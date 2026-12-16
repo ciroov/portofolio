@@ -1,0 +1,11 @@
+{
+  "name": "xyroorynzz-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal portfolio xyroorynzz — static HTML/CSS/Vanilla JS",
+  "scripts": {
+    "dev": "npx serve public",
+    "start": "npx serve public"
+  },
+  "license": "MIT"
+}
