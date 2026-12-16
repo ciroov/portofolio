@@ -41,8 +41,8 @@ window.SITE_CONFIG = {
   theme: {
     primaryColor: "#B6FF35",
     accentColor: "#B6FF35",
-    backgroundColor: "#080908",
-    secondaryBackground: "#101210",
+    backgroundColor: "#050505",
+    secondaryBackground: "#0b0d0b",
     primaryText: "#F5F5F5",
     secondaryText: "#929892",
     borderColor: "rgba(255,255,255,0.08)"
@@ -53,16 +53,23 @@ window.SITE_CONFIG = {
     showContact: true, showAvailabilityBadge: true, showBackToTop: true
   },
   hero: {
-    heading: "Building Digital Experiences Through Bots & Code.",
-    ctaPrimary: "Explore Projects",
+    greeting: "< Hello, I'm />",
+    ctaPrimary: "View My Work",
     ctaSecondary: "Contact Me",
     terminalMission: "Build useful bots, APIs, and tools."
   },
   about: {
     title: "About Me",
+    headline: "I'm xyroorynzz, a bot developer who values {automation} and {reliability}.",
     paragraphs: [
       "Saya adalah seorang Bot Developer yang memulai perjalanan programming sejak 2021. Berfokus pada pengembangan WhatsApp Bot dan Telegram Bot, serta terus memperluas kemampuan di bidang backend development dan web development.",
       "Saya senang membangun project digital, mengembangkan sistem otomatisasi, dan menciptakan solusi yang dapat digunakan banyak orang."
+    ],
+    avatar: "", // path foto/logo, mis. "assets/images/avatar.png"; kosong = inisial
+    stats: [ // number: "years" (otomatis dari personal.started), "projects" (jumlah project aktif), atau angka
+      { icon: "terminal", number: "years", suffix: "+", label: "Years Coding" },
+      { icon: "code", number: "projects", suffix: "", label: "Featured Projects" },
+      { icon: "users", number: "400", suffix: "+", label: "Licensed Users" }
     ]
   },
   skills: [
@@ -95,24 +102,28 @@ window.SITE_CONFIG = {
       thumbnail: "", technologies: ["HTML", "CSS", "JavaScript"], githubUrl: "", demoUrl: "", featured: true, enabled: true, status: "Active" }
   ],
   experience: [
-    { year: "2021", title: "Started Development", description: "Memulai perjalanan programming dengan mengembangkan WhatsApp Bot dan Telegram Bot.", enabled: true },
-    { year: "Growth", title: "Bot Development & Expansion", description: "Mulai memperluas kemampuan dalam backend development, API, dan web development sambil tetap berfokus pada pengembangan bot.", enabled: true },
-    { year: "Product", title: "Alice Assistant — Product Development", description: "Membangun dan mengembangkan Alice Assistant hingga memiliki lebih dari 400 pengguna license.", enabled: true },
-    { year: "Present", title: "Continuous Development", description: "Terus mengembangkan berbagai project digital, bot, API, dan layanan berbasis web.", enabled: true }
+    { year: "2021", title: "Started Development", subtitle: "Bot Development", icon: "code", description: "Memulai perjalanan programming dengan mengembangkan WhatsApp Bot dan Telegram Bot.", enabled: true },
+    { year: "Growth", title: "Bot Development & Expansion", subtitle: "Backend & Web", icon: "server", description: "Mulai memperluas kemampuan dalam backend development, API, dan web development sambil tetap berfokus pada pengembangan bot.", enabled: true },
+    { year: "Product", title: "Product Development", subtitle: "Alice Assistant", icon: "bot", description: "Membangun dan mengembangkan Alice Assistant hingga memiliki lebih dari 400 pengguna license.", enabled: true },
+    { year: "Present", title: "Continuous Development", subtitle: "Alice Ecosystem", icon: "cloud", description: "Terus mengembangkan berbagai project digital, bot, API, dan layanan berbasis web.", enabled: true }
   ],
   achievements: [
     { number: 400, suffix: "+", title: "Licensed Users", description: "Alice Assistant has reached more than 400 licensed users.", enabled: true }
   ],
-  // Layanan awal = saran; ubah / matikan lewat enabled.
+  // Kartu "Skills & Services" (6 kartu). Ubah / matikan lewat enabled.
   services: [
-    { name: "Bot Development", description: "Pengembangan WhatsApp Bot dan Telegram Bot.", icon: "bot", enabled: true },
-    { name: "REST API Development", description: "Pembuatan layanan REST API untuk aplikasi dan bot.", icon: "server", enabled: true },
-    { name: "Web Development", description: "Pembuatan website dan dashboard berbasis web.", icon: "layout", enabled: true }
+    { name: "WhatsApp Bot", description: "Bots built with Node.js and Baileys, with automation features.", icon: "bot", enabled: true },
+    { name: "Telegram Bot", description: "Bots with downloader, utility, and tool features.", icon: "telegram", enabled: true },
+    { name: "REST API", description: "Designing and building APIs with Express.js.", icon: "server", enabled: true },
+    { name: "Backend Development", description: "Server-side logic and integrations for bots and web apps.", icon: "db", enabled: true },
+    { name: "Web Development", description: "Responsive websites and dashboards in HTML, CSS, and JavaScript.", icon: "layout", enabled: true },
+    { name: "Deployment", description: "Shipping projects with Git & GitHub and Vercel.", icon: "cloud", enabled: true }
   ],
   testimonials: [], // { name, role, text, enabled } — kosong agar tidak ada testimoni palsu
   contact: {
     heading: "Let's Build Something Together.",
-    description: "Have a project in mind? Let's connect and create something useful."
+    description: "Have a project in mind? Let's connect and create something useful.",
+    projectTypes: ["WhatsApp Bot", "Telegram Bot", "REST API", "Web Development", "Other"]
   },
   footer: { credit: "Designed & Developed by xyroorynzz." }
 };
